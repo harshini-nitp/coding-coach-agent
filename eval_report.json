@@ -1,0 +1,36 @@
+{
+  "total_cases": 4,
+  "bug_detection_accuracy": "100%",
+  "tool_routing_accuracy": "75%",
+  "avg_latency_ms": 20497.08,
+  "details": [
+    {
+      "test_case": "Sliding Window - Missing While Shrink (Buggy)",
+      "bug_detection_correct": true,
+      "both_tools_triggered": true,
+      "latency_ms": 14782.53,
+      "pattern_detected": "sliding_window"
+    },
+    {
+      "test_case": "Two Pointers - Off-by-One Loop (Buggy)",
+      "bug_detection_correct": true,
+      "both_tools_triggered": true,
+      "latency_ms": 19888.71,
+      "pattern_detected": "off-by-one error"
+    },
+    {
+      "test_case": "Two Pointers - Valid Solution (Clean)",
+      "bug_detection_correct": true,
+      "both_tools_triggered": true,
+      "latency_ms": 24685.89,
+      "pattern_detected": "two-pointer"
+    },
+    {
+      "test_case": "Dynamic Programming - Missing Base Case (Buggy)",
+      "bug_detection_correct": true,
+      "both_tools_triggered": false,
+      "latency_ms": 22631.19,
+      "pattern_detected": "edge case index out of bounds"
+    }
+  ]
+}
